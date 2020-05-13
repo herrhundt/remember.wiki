@@ -1,1 +1,12 @@
-Welcome to the remember wiki!
+Die im [fork](https://github.com/stellingsimon/remember)von @stellingsimon angefangene Übersetzung soll weiter bearbeiten und ggf. auch fertigstellt werden. Damit arbeiten wir nichti nur an etwas Sinnvollem für die Netzgemeinde, sondern ihr lernt auch die Möglichkeiten von Github kennen. 
+ 
+Sinnvoll ist es dazu, dass jeder Abschnitte von ca. 250 Zeilen Code überarbeitet. 
+
+** Überarbeiten heißt hier: **
+* Überprüfen der Rechtschreibung und Zeichensetzung
+* Überprüfen der Übersetzung
+* Überprüfen, ob der Satz ggf. besser formuliert werden kann/muss
+
+Dazu stellt ändert bitte die Datei [de.html](https://github.com/herrhundt/remember/blob/master/de.html) entsprechend und erstellt dazu einen Pull Request (siehe bisheriger Pull-Request). 
+* Update de.html (L0-250) 
+
