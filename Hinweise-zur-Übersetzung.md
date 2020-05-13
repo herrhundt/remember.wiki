@@ -7,6 +7,6 @@ Sinnvoll ist es dazu, dass jeder Abschnitte von ca. 250 Zeilen Code überarbeite
 * Überprüfen der Übersetzung
 * Überprüfen, ob der Satz ggf. besser formuliert werden kann/muss
 
-Dazu stellt ändert bitte die Datei [de.html](https://github.com/herrhundt/remember/blob/master/de.html) entsprechend und erstellt dazu einen Pull Request (siehe bisheriger Pull-Request). 
-* Update de.html (L0-250) 
+Dazu ändert bitte die Datei [de.html](https://github.com/herrhundt/remember/blob/master/de.html) entsprechend. 
+Achtet beim Commit auf eine einheitliche Benennung (Update de.html L0-250) und erstellt jeweils einen eigenen neuen Zweig (new branch) und einen Pull Request (PR). 
 
