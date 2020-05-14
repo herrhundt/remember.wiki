@@ -10,3 +10,10 @@ Sinnvoll ist es dazu, dass jeder Abschnitte von ca. 250 Zeilen Code überarbeite
 Dazu ändert bitte die Datei [de.html](https://github.com/herrhundt/remember/blob/master/de.html) entsprechend. 
 Achtet beim Commit auf eine einheitliche Benennung (Update de.html L0-250) und erstellt jeweils einen eigenen neuen Zweig (new branch) und einen Pull Request (PR). 
 
+Wer übersetzt was? 
+* 0-250 @herr_hundt
+* 0-250 @herr_hundt
+* 0-250 @herr_hundt
+* 0-250 @herr_hundt
+* 0-250 @herr_hundt
+
