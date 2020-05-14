@@ -12,8 +12,15 @@ Achtet beim Commit auf eine einheitliche Benennung (Update de.html L0-250) und e
 
 Wer übersetzt was? 
 * 0-250 @herr_hundt
-* 0-250 @herr_hundt
-* 0-250 @herr_hundt
-* 0-250 @herr_hundt
-* 0-250 @herr_hundt
+* 251-500 @its-nico
+* 501-750 @TubaKarte
+* 751-1000 @Picman2000
+* 1001-1250 @Odakova2 
+* 1251-1500 @randomcmd
+* 1501-1750 @noahdyj
+* 1751-2000 
+* 2001-2250
+* 2251-2500
+* 2501-EOF
+
 
