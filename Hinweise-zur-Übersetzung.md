@@ -1,4 +1,4 @@
-Die im [fork](https://github.com/stellingsimon/remember)von @stellingsimon angefangene Übersetzung soll weiter bearbeiten und ggf. auch fertigstellt werden. Damit arbeiten wir nichti nur an etwas Sinnvollem für die Netzgemeinde, sondern ihr lernt auch die Möglichkeiten von Github kennen. 
+Die im [fork](https://github.com/stellingsimon/remember) von @stellingsimon angefangene Übersetzung soll weiter bearbeitet und ggf. auch fertigstellt werden. Damit arbeiten wir nicht nur an etwas Sinnvollem für die Netzgemeinde, sondern ihr lernt auch die Möglichkeiten von Github kennen. 
  
 Sinnvoll ist es dazu, dass jeder Abschnitte von ca. 250 Zeilen Code überarbeitet. 
 
