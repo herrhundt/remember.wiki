@@ -18,7 +18,7 @@ Wer übersetzt was?
 * 1001-1250 @Odakova2 
 * 1251-1500 @randomcmd
 * 1501-1750 @noahdyj
-* 1751-2000 
+* 1751-2000 @TubaKarte
 * 2001-2250
 * 2251-2500
 * 2501-EOF
