@@ -21,6 +21,6 @@ Wer übersetzt was?
 * 1751-2000 @TubaKarte
 * 2001-2250
 * 2251-2500
-* 2501-EOF
+* 2501-EOF @randomcmd
 
 
